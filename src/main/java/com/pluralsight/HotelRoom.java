@@ -14,9 +14,7 @@ public class HotelRoom {
     private boolean dirty;
 
 
-    // ========================
     // CONSTRUCTOR
-    // ========================
 
     // This constructor sets the initial values for a Room when it's created
     public HotelRoom(int numberOfBeds, double price, boolean occupied, boolean dirty) {
@@ -25,11 +23,6 @@ public class HotelRoom {
         this.occupied = occupied;
         this.dirty = dirty;
     }
-
-
-    // ========================
-    // GETTERS (ACCESSORS)
-    // ========================
 
     public int getNumberOfBeds() {
         return this.numberOfBeds;
