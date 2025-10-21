@@ -13,11 +13,9 @@ public class Reservation {
         this.isWeekend = isWeekend;
 
         if (roomType.equalsIgnoreCase("king")) {
-            this.price = 250.00;
+            this.price = 139.00;
         } else if (roomType.equalsIgnoreCase("double")) {
-            this.price = 555.00;
-        } else {
-            this.price = 0.00;
+            this.price = 124.00;
         }
         if (isWeekend) {
             this.price = this.price * 1.10; //10% increase
@@ -55,5 +53,13 @@ public class Reservation {
     public void setNumberOfNights(int numberOfNights) {
         this.numberOfNights = numberOfNights;
     }
-}
 
+    public double getReservationTotal() {
+        double upCharge = this.price; //upCharge stays the same when it's not a weekend reservation
+
+        if (this.isWeekend) {
+            upCharge *= 1.1;
+        }
+        return this.numberOfNights * upCharge;
+    }
+}

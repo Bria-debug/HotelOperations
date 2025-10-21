@@ -4,7 +4,7 @@ public class HotelOperations {
     public static void main(String[] args) {
 
         // Create a Room
-        HotelRoom room1 = new HotelRoom(2, 555.00, false, false);
+        HotelRoom room1 = new HotelRoom(2, 124.00, false, false);
         System.out.println("Room available? " + room1.isAvailable());
 
         // Create a Reservation for a king room, 3 nights, over the weekend
