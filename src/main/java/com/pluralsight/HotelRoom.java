@@ -40,7 +40,7 @@ public class HotelRoom {
         return this.dirty;
     }
 
-    // Derived getter — this one has no backing variable.
+    // Derived getter
     // A room is available if it is NOT dirty and NOT occupied.
     public boolean isAvailable() {
         return !this.occupied && !this.dirty;
